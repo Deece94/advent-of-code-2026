@@ -1,3 +1,4 @@
 {
-	"github.copilot.editor.enableAutoCompletions": false
+	"github.copilot.editor.enableCodeActions": false,
+	"github.copilot.enable": false
 }
